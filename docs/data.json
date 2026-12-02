@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02 14:54 UTC",
+  "updated_at": "2026-12-02 17:17 UTC",
   "metrics": {
-    "total_return_pct": 14.51,
-    "ytd_return_pct": 14.51,
-    "sharpe_ratio": 1.4,
+    "total_return_pct": 14.79,
+    "ytd_return_pct": 14.79,
+    "sharpe_ratio": 1.42,
     "max_drawdown_pct": 10.35,
-    "total_trades": 238,
+    "total_trades": 239,
     "win_rate": 31.68,
-    "current_value": 114507.35
+    "current_value": 114792.74
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -351,7 +351,7 @@
       110845.83,
       110846.36,
       111980.77,
-      114507.35
+      114792.74
     ],
     "benchmark": [
       null,
@@ -522,7 +522,7 @@
       102804.71,
       102804.71,
       103454.02,
-      104535.25
+      104303.76
     ]
   },
   "positions": [
@@ -847,6 +847,15 @@
       "avg_cost": 1.0,
       "opened_at": "2026-12-02",
       "triggering_insider": "SHAMIR NACHUM",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "ADMQ",
+      "shares": 170390.0,
+      "avg_cost": 0.03,
+      "opened_at": "2026-12-02",
+      "triggering_insider": "Tsang Chi Kwong",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1504,6 +1513,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-02 17:17:12",
+      "ticker": "ADMQ",
+      "action": "BUY",
+      "price": 0.03,
+      "shares": 170390.0,
+      "total_value": 5742.14,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Tsang Chi Kwong"
+    },
     {
       "timestamp": "2026-12-02 12:02:16",
       "ticker": "STXS",
@@ -2493,16 +2512,6 @@
       "total_value": 7431.3,
       "reason": "Take profit (+26.0% ≥ +25.0%)",
       "triggering_insider": "Shechter Guy"
-    },
-    {
-      "timestamp": "2026-09-30 21:55:38",
-      "ticker": "ADRX",
-      "action": "BUY",
-      "price": 19.94,
-      "shares": 4.0,
-      "total_value": 79.76,
-      "reason": "Score 88.2 ≥ 70",
-      "triggering_insider": "ORBIMED ADVISORS LLC"
     }
   ]
 }
