@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01 10:28 UTC",
+  "updated_at": "2026-12-02 12:02 UTC",
   "metrics": {
-    "total_return_pct": 11.98,
-    "ytd_return_pct": 11.98,
-    "sharpe_ratio": 1.2,
+    "total_return_pct": 14.04,
+    "ytd_return_pct": 14.04,
+    "sharpe_ratio": 1.37,
     "max_drawdown_pct": 10.35,
-    "total_trades": 234,
-    "win_rate": 29.59,
-    "current_value": 111980.77
+    "total_trades": 238,
+    "win_rate": 31.68,
+    "current_value": 114040.68
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -179,7 +179,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "portfolio": [
       100000.0,
@@ -349,7 +350,8 @@
       109387.74,
       110845.83,
       110846.36,
-      111980.77
+      111980.77,
+      114040.68
     ],
     "benchmark": [
       null,
@@ -519,7 +521,8 @@
       101164.51,
       102804.71,
       102804.71,
-      103454.02
+      103454.02,
+      104319.29
     ]
   },
   "positions": [
@@ -628,15 +631,6 @@
       "avg_cost": 15.24,
       "opened_at": "2026-10-16",
       "triggering_insider": "Miller Kevin S.",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "ACOG",
-      "shares": 656.0,
-      "avg_cost": 8.5,
-      "opened_at": "2026-10-19",
-      "triggering_insider": "Opaleye Management Inc.",
       "current_price": null,
       "pnl_pct": null
     },
@@ -794,15 +788,6 @@
       "pnl_pct": null
     },
     {
-      "ticker": "EQPT",
-      "shares": 1.0,
-      "avg_cost": 14.11,
-      "opened_at": "2026-11-19",
-      "triggering_insider": "Schlacks Jabbok",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "MP",
       "shares": 155.0,
       "avg_cost": 33.95,
@@ -817,15 +802,6 @@
       "avg_cost": 5.53,
       "opened_at": "2026-11-20",
       "triggering_insider": "Parrott Andrew",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "VTIX",
-      "shares": 9715.0,
-      "avg_cost": 0.37,
-      "opened_at": "2026-11-20",
-      "triggering_insider": "McGinnis Thomas Lynn",
       "current_price": null,
       "pnl_pct": null
     },
@@ -862,6 +838,15 @@
       "avg_cost": 1.15,
       "opened_at": "2026-12-01",
       "triggering_insider": "Lee Tien-Li",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "STXS",
+      "shares": 5702.0,
+      "avg_cost": 1.0,
+      "opened_at": "2026-12-02",
+      "triggering_insider": "SHAMIR NACHUM",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1519,6 +1504,46 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-02 12:02:16",
+      "ticker": "STXS",
+      "action": "BUY",
+      "price": 1.0,
+      "shares": 5702.0,
+      "total_value": 5702.0,
+      "reason": "Score 73.0 ≥ 70",
+      "triggering_insider": "SHAMIR NACHUM"
+    },
+    {
+      "timestamp": "2026-12-02 12:02:10",
+      "ticker": "VTIX",
+      "action": "SELL",
+      "price": 0.49,
+      "shares": 9715.0,
+      "total_value": 4724.4,
+      "reason": "Take profit (+31.0% ≥ +25.0%)",
+      "triggering_insider": "McGinnis Thomas Lynn"
+    },
+    {
+      "timestamp": "2026-12-02 12:02:09",
+      "ticker": "EQPT",
+      "action": "SELL",
+      "price": 17.72,
+      "shares": 1.0,
+      "total_value": 17.72,
+      "reason": "Take profit (+25.6% ≥ +25.0%)",
+      "triggering_insider": "Schlacks Jabbok"
+    },
+    {
+      "timestamp": "2026-12-02 12:02:07",
+      "ticker": "ACOG",
+      "action": "SELL",
+      "price": 10.78,
+      "shares": 656.0,
+      "total_value": 7068.4,
+      "reason": "Take profit (+26.8% ≥ +25.0%)",
+      "triggering_insider": "Opaleye Management Inc."
+    },
     {
       "timestamp": "2026-12-01 04:19:35",
       "ticker": "AARD",
@@ -2478,46 +2503,6 @@
       "total_value": 79.76,
       "reason": "Score 88.2 ≥ 70",
       "triggering_insider": "ORBIMED ADVISORS LLC"
-    },
-    {
-      "timestamp": "2026-09-30 21:55:34",
-      "ticker": "MDRR",
-      "action": "SELL",
-      "price": 10.0,
-      "shares": 2.0,
-      "total_value": 20.0,
-      "reason": "Stop loss (-16.6% ≤ -12.0%)",
-      "triggering_insider": "Winn Charles Brent Jr."
-    },
-    {
-      "timestamp": "2026-09-30 18:40:24",
-      "ticker": "INBX",
-      "action": "BUY",
-      "price": 102.08,
-      "shares": 12.0,
-      "total_value": 1224.96,
-      "reason": "Score 76.6 ≥ 70",
-      "triggering_insider": "Lappe Mark"
-    },
-    {
-      "timestamp": "2026-09-30 18:40:16",
-      "ticker": "SMID",
-      "action": "SELL",
-      "price": 22.95,
-      "shares": 56.0,
-      "total_value": 1285.2,
-      "reason": "Stop loss (-12.1% ≤ -12.0%)",
-      "triggering_insider": "SMITH ASHLEY B"
-    },
-    {
-      "timestamp": "2026-09-28 20:20:04",
-      "ticker": "ADAG",
-      "action": "BUY",
-      "price": 3.2,
-      "shares": 5.0,
-      "total_value": 16.0,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "Tam Man Kin"
     }
   ]
 }
