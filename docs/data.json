@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02 17:17 UTC",
+  "updated_at": "2026-12-03 16:09 UTC",
   "metrics": {
-    "total_return_pct": 14.79,
-    "ytd_return_pct": 14.79,
-    "sharpe_ratio": 1.42,
+    "total_return_pct": 14.59,
+    "ytd_return_pct": 14.59,
+    "sharpe_ratio": 1.4,
     "max_drawdown_pct": 10.35,
-    "total_trades": 239,
-    "win_rate": 31.68,
-    "current_value": 114792.74
+    "total_trades": 241,
+    "win_rate": 33.01,
+    "current_value": 114592.65
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -180,7 +180,8 @@
       "2026-11-27",
       "2026-11-28",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "portfolio": [
       100000.0,
@@ -351,7 +352,8 @@
       110845.83,
       110846.36,
       111980.77,
-      114792.74
+      114792.74,
+      114592.65
     ],
     "benchmark": [
       null,
@@ -522,7 +524,8 @@
       102804.71,
       102804.71,
       103454.02,
-      104303.76
+      104303.76,
+      104323.52
     ]
   },
   "positions": [
@@ -716,15 +719,6 @@
       "pnl_pct": null
     },
     {
-      "ticker": "ADTN",
-      "shares": 164.0,
-      "avg_cost": 4.49,
-      "opened_at": "2026-11-10",
-      "triggering_insider": "Santo Timothy P",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "AWRE",
       "shares": 1.0,
       "avg_cost": 0.89,
@@ -793,15 +787,6 @@
       "avg_cost": 33.95,
       "opened_at": "2026-11-20",
       "triggering_insider": "Corbett Ryan",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "ITG",
-      "shares": 956.0,
-      "avg_cost": 5.53,
-      "opened_at": "2026-11-20",
-      "triggering_insider": "Parrott Andrew",
       "current_price": null,
       "pnl_pct": null
     },
@@ -1513,6 +1498,26 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-03 16:09:44",
+      "ticker": "ITG",
+      "action": "SELL",
+      "price": 6.97,
+      "shares": 956.0,
+      "total_value": 6663.32,
+      "reason": "Take profit (+26.0% ≥ +25.0%)",
+      "triggering_insider": "Parrott Andrew"
+    },
+    {
+      "timestamp": "2026-12-03 16:09:43",
+      "ticker": "ADTN",
+      "action": "SELL",
+      "price": 5.78,
+      "shares": 164.0,
+      "total_value": 947.92,
+      "reason": "Take profit (+28.7% ≥ +25.0%)",
+      "triggering_insider": "Santo Timothy P"
+    },
     {
       "timestamp": "2026-12-02 17:17:12",
       "ticker": "ADMQ",
@@ -2492,26 +2497,6 @@
       "total_value": 1918.96,
       "reason": "Score 74.0 ≥ 70",
       "triggering_insider": "Cavers Greg"
-    },
-    {
-      "timestamp": "2026-10-02 18:46:44",
-      "ticker": "PRHI",
-      "action": "BUY",
-      "price": 6.93,
-      "shares": 795.0,
-      "total_value": 5509.35,
-      "reason": "Score 89.0 ≥ 70",
-      "triggering_insider": "MELOCHE HAROLD J"
-    },
-    {
-      "timestamp": "2026-10-02 18:46:38",
-      "ticker": "ASYS",
-      "action": "SELL",
-      "price": 17.95,
-      "shares": 414.0,
-      "total_value": 7431.3,
-      "reason": "Take profit (+26.0% ≥ +25.0%)",
-      "triggering_insider": "Shechter Guy"
     }
   ]
 }
