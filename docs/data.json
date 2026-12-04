@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03 21:23 UTC",
+  "updated_at": "2026-12-04 10:57 UTC",
   "metrics": {
-    "total_return_pct": 14.12,
-    "ytd_return_pct": 14.12,
+    "total_return_pct": 14.14,
+    "ytd_return_pct": 14.14,
     "sharpe_ratio": 1.36,
     "max_drawdown_pct": 10.35,
-    "total_trades": 241,
-    "win_rate": 33.01,
-    "current_value": 114123.53
+    "total_trades": 242,
+    "win_rate": 32.69,
+    "current_value": 114138.21
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -181,7 +181,8 @@
       "2026-11-28",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "portfolio": [
       100000.0,
@@ -353,7 +354,8 @@
       110846.36,
       111980.77,
       114792.74,
-      114123.53
+      114123.53,
+      114138.21
     ],
     "benchmark": [
       null,
@@ -525,7 +527,8 @@
       102804.71,
       103454.02,
       104303.76,
-      104350.34
+      104350.34,
+      104337.64
     ]
   },
   "positions": [
@@ -832,15 +835,6 @@
       "avg_cost": 1.0,
       "opened_at": "2026-12-02",
       "triggering_insider": "SHAMIR NACHUM",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "ADMQ",
-      "shares": 170390.0,
-      "avg_cost": 0.03,
-      "opened_at": "2026-12-02",
-      "triggering_insider": "Tsang Chi Kwong",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1498,6 +1492,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-04 10:57:43",
+      "ticker": "ADMQ",
+      "action": "SELL",
+      "price": 0.03,
+      "shares": 170390.0,
+      "total_value": 4941.31,
+      "reason": "Stop loss (-13.9% ≤ -12.0%)",
+      "triggering_insider": "Tsang Chi Kwong"
+    },
     {
       "timestamp": "2026-12-03 16:09:44",
       "ticker": "ITG",
@@ -2487,16 +2491,6 @@
       "total_value": 14.0,
       "reason": "Stop loss (-12.5% ≤ -12.0%)",
       "triggering_insider": "Tam Man Kin"
-    },
-    {
-      "timestamp": "2026-10-02 18:46:49",
-      "ticker": "HELP",
-      "action": "BUY",
-      "price": 11.56,
-      "shares": 166.0,
-      "total_value": 1918.96,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "Cavers Greg"
     }
   ]
 }
