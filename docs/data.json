@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05 00:40 UTC",
+  "updated_at": "2026-12-05 03:24 UTC",
   "metrics": {
     "total_return_pct": 12.4,
     "ytd_return_pct": 12.4,
     "sharpe_ratio": 1.19,
     "max_drawdown_pct": 10.35,
-    "total_trades": 244,
+    "total_trades": 245,
     "win_rate": 32.38,
-    "current_value": 112396.5
+    "current_value": 112395.03
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -357,7 +357,7 @@
       114792.74,
       114123.53,
       112396.5,
-      112396.5
+      112395.03
     ],
     "benchmark": [
       null,
@@ -838,6 +838,15 @@
       "avg_cost": 32.41,
       "opened_at": "2026-12-04",
       "triggering_insider": "Decker Mark Okey Jr",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "CIRC",
+      "shares": 14785.0,
+      "avg_cost": 0.38,
+      "opened_at": "2026-12-05",
+      "triggering_insider": "Murphy Kevin James",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1495,6 +1504,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-05 03:24:44",
+      "ticker": "CIRC",
+      "action": "BUY",
+      "price": 0.38,
+      "shares": 14785.0,
+      "total_value": 5619.78,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Murphy Kevin James"
+    },
     {
       "timestamp": "2026-12-04 21:43:57",
       "ticker": "XRN",
@@ -2484,16 +2503,6 @@
       "total_value": 69.52,
       "reason": "Stop loss (-12.8% ≤ -12.0%)",
       "triggering_insider": "ORBIMED ADVISORS LLC"
-    },
-    {
-      "timestamp": "2026-10-07 19:37:43",
-      "ticker": "RWT",
-      "action": "SELL",
-      "price": 3.31,
-      "shares": 12.0,
-      "total_value": 39.72,
-      "reason": "Stop loss (-14.9% ≤ -12.0%)",
-      "triggering_insider": "Carillo Brooke"
     }
   ]
 }
