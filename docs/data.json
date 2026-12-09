@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08 07:27 UTC",
+  "updated_at": "2026-12-09 00:25 UTC",
   "metrics": {
-    "total_return_pct": 9.27,
-    "ytd_return_pct": 9.27,
-    "sharpe_ratio": 0.9,
+    "total_return_pct": 8.28,
+    "ytd_return_pct": 8.28,
+    "sharpe_ratio": 0.82,
     "max_drawdown_pct": 10.35,
-    "total_trades": 249,
-    "win_rate": 31.48,
-    "current_value": 109266.58
+    "total_trades": 250,
+    "win_rate": 31.19,
+    "current_value": 108283.96
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -184,7 +184,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "portfolio": [
       100000.0,
@@ -359,7 +360,8 @@
       114123.53,
       112396.5,
       112395.03,
-      109266.58
+      109266.58,
+      108283.96
     ],
     "benchmark": [
       null,
@@ -534,7 +536,8 @@
       104350.34,
       102770.84,
       102770.84,
-      101791.23
+      101791.23,
+      102245.74
     ]
   },
   "positions": [
@@ -796,15 +799,6 @@
       "avg_cost": 144.98,
       "opened_at": "2026-12-01",
       "triggering_insider": "Cannon-Brookes Michael",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "AARD",
-      "shares": 10.0,
-      "avg_cost": 1.15,
-      "opened_at": "2026-12-01",
-      "triggering_insider": "Lee Tien-Li",
       "current_price": null,
       "pnl_pct": null
     },
@@ -1489,6 +1483,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-09 00:25:27",
+      "ticker": "AARD",
+      "action": "SELL",
+      "price": 0.98,
+      "shares": 10.0,
+      "total_value": 9.75,
+      "reason": "Stop loss (-15.2% ≤ -12.0%)",
+      "triggering_insider": "Lee Tien-Li"
+    },
     {
       "timestamp": "2026-12-08 03:15:20",
       "ticker": "GSIT",
@@ -2478,16 +2482,6 @@
       "total_value": 1044.84,
       "reason": "Stop loss (-14.7% ≤ -12.0%)",
       "triggering_insider": "Lappe Mark"
-    },
-    {
-      "timestamp": "2026-10-13 19:59:10",
-      "ticker": "CIA",
-      "action": "SELL",
-      "price": 3.44,
-      "shares": 5.0,
-      "total_value": 17.2,
-      "reason": "Stop loss (-12.0% ≤ -12.0%)",
-      "triggering_insider": "Stenberg Jon"
     }
   ]
 }
