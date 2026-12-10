@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 06:30 UTC",
+  "updated_at": "2026-12-10 04:47 UTC",
   "metrics": {
-    "total_return_pct": 8.29,
-    "ytd_return_pct": 8.29,
-    "sharpe_ratio": 0.82,
+    "total_return_pct": 7.95,
+    "ytd_return_pct": 7.95,
+    "sharpe_ratio": 0.78,
     "max_drawdown_pct": 10.35,
-    "total_trades": 250,
-    "win_rate": 31.19,
-    "current_value": 108289.87
+    "total_trades": 252,
+    "win_rate": 30.91,
+    "current_value": 107949.34
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -185,7 +185,8 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "portfolio": [
       100000.0,
@@ -361,7 +362,8 @@
       112396.5,
       112395.03,
       109266.58,
-      108289.87
+      108289.87,
+      107949.34
     ],
     "benchmark": [
       null,
@@ -537,7 +539,8 @@
       102770.84,
       102770.84,
       101791.23,
-      102245.74
+      102245.74,
+      102300.8
     ]
   },
   "positions": [
@@ -812,20 +815,20 @@
       "pnl_pct": null
     },
     {
-      "ticker": "CIRC",
-      "shares": 14785.0,
-      "avg_cost": 0.38,
-      "opened_at": "2026-12-05",
-      "triggering_insider": "Murphy Kevin James",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "GSIT",
       "shares": 2016.0,
       "avg_cost": 2.71,
       "opened_at": "2026-12-08",
       "triggering_insider": "Schirle Douglas M.",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "REI",
+      "shares": 5343.0,
+      "avg_cost": 1.01,
+      "opened_at": "2026-12-10",
+      "triggering_insider": "Johl Sundip Singh",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1483,6 +1486,26 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-10 04:47:24",
+      "ticker": "REI",
+      "action": "BUY",
+      "price": 1.01,
+      "shares": 5343.0,
+      "total_value": 5396.43,
+      "reason": "Score 72.7 ≥ 70",
+      "triggering_insider": "Johl Sundip Singh"
+    },
+    {
+      "timestamp": "2026-12-10 04:47:20",
+      "ticker": "CIRC",
+      "action": "SELL",
+      "price": 0.3,
+      "shares": 14785.0,
+      "total_value": 4382.27,
+      "reason": "Stop loss (-22.0% ≤ -12.0%)",
+      "triggering_insider": "Murphy Kevin James"
+    },
     {
       "timestamp": "2026-12-09 00:25:27",
       "ticker": "AARD",
@@ -2462,26 +2485,6 @@
       "total_value": 4235.76,
       "reason": "Stop loss (-12.9% ≤ -12.0%)",
       "triggering_insider": "Miller Michael Thomas"
-    },
-    {
-      "timestamp": "2026-10-13 19:59:23",
-      "ticker": "NEOG",
-      "action": "BUY",
-      "price": 11.74,
-      "shares": 90.0,
-      "total_value": 1056.6,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "Nassif Mikheal"
-    },
-    {
-      "timestamp": "2026-10-13 19:59:13",
-      "ticker": "INBX",
-      "action": "SELL",
-      "price": 87.07,
-      "shares": 12.0,
-      "total_value": 1044.84,
-      "reason": "Stop loss (-14.7% ≤ -12.0%)",
-      "triggering_insider": "Lappe Mark"
     }
   ]
 }
