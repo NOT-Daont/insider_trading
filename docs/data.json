@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 11:44 UTC",
+  "updated_at": "2026-12-15 11:02 UTC",
   "metrics": {
-    "total_return_pct": 5.48,
-    "ytd_return_pct": 5.48,
-    "sharpe_ratio": 0.56,
-    "max_drawdown_pct": 10.61,
-    "total_trades": 255,
+    "total_return_pct": 5.35,
+    "ytd_return_pct": 5.35,
+    "sharpe_ratio": 0.55,
+    "max_drawdown_pct": 10.72,
+    "total_trades": 256,
     "win_rate": 30.09,
-    "current_value": 105475.62
+    "current_value": 105348.61
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -188,7 +188,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-15"
     ],
     "portfolio": [
       100000.0,
@@ -367,7 +368,8 @@
       108289.87,
       107945.12,
       105670.4,
-      105475.62
+      105475.62,
+      105348.61
     ],
     "benchmark": [
       null,
@@ -546,7 +548,8 @@
       102245.74,
       102300.8,
       99301.29,
-      99553.95
+      99553.95,
+      98444.49
     ]
   },
   "positions": [
@@ -808,6 +811,15 @@
       "avg_cost": 1.01,
       "opened_at": "2026-12-10",
       "triggering_insider": "Johl Sundip Singh",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "TEAM",
+      "shares": 42.0,
+      "avg_cost": 124.12,
+      "opened_at": "2026-12-15",
+      "triggering_insider": "Cannon-Brookes Michael",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1282,6 +1294,19 @@
       "cluster": true
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-11",
+      "shares": 4718.0,
+      "price": 127.04,
+      "value": 599390.76,
+      "tx_code": "P",
+      "score": 83.3,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "ACCV",
       "insider_name": "Rubiera Michael",
       "insider_title": "Chief Executive Officer",
@@ -1373,6 +1398,32 @@
       "cluster": false
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-11",
+      "shares": 3313.0,
+      "price": 125.22,
+      "value": 414849.55,
+      "tx_code": "P",
+      "score": 81.8,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-11",
+      "shares": 3269.0,
+      "price": 126.25,
+      "value": 412695.89,
+      "tx_code": "P",
+      "score": 81.7,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "IBP",
       "insider_name": "Miller Michael Thomas",
       "insider_title": "Executive VP & CFO",
@@ -1423,48 +1474,19 @@
       "score": 81.3,
       "hit_rate": 50.0,
       "cluster": false
-    },
-    {
-      "ticker": "FCNCA",
-      "insider_name": "HOLDING FRANK B JR",
-      "insider_title": "Chairman and CEO",
-      "trade_date": "2026-06-04",
-      "shares": 45.0,
-      "price": 1779.99,
-      "value": 80099.55,
-      "tx_code": "P",
-      "score": 81.2,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "IBP",
-      "insider_name": "Miller Michael Thomas",
-      "insider_title": "Executive VP & CFO",
-      "trade_date": "2026-05-11",
-      "shares": 190.0,
-      "price": 216.33,
-      "value": 41102.7,
-      "tx_code": "P",
-      "score": 81.1,
-      "hit_rate": 50.0,
-      "cluster": true
-    },
-    {
-      "ticker": "CTSO",
-      "insider_name": "Capponi Vincent",
-      "insider_title": "President and COO",
-      "trade_date": "2026-11-20",
-      "shares": 2895.0,
-      "price": 5.18,
-      "value": 14996.1,
-      "tx_code": "P",
-      "score": 81.0,
-      "hit_rate": 50.0,
-      "cluster": true
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-15 11:02:31",
+      "ticker": "TEAM",
+      "action": "BUY",
+      "price": 124.12,
+      "shares": 42.0,
+      "total_value": 5213.04,
+      "reason": "Score 83.3 ≥ 70",
+      "triggering_insider": "Cannon-Brookes Michael"
+    },
     {
       "timestamp": "2026-12-12 06:49:53",
       "ticker": "TEAM",
@@ -2454,16 +2476,6 @@
       "total_value": 14.1,
       "reason": "Stop loss (-14.3% ≤ -12.0%)",
       "triggering_insider": "Rubiera Michael"
-    },
-    {
-      "timestamp": "2026-10-14 21:19:34",
-      "ticker": "BCDA",
-      "action": "SELL",
-      "price": 0.93,
-      "shares": 15.0,
-      "total_value": 13.91,
-      "reason": "Stop loss (-15.7% ≤ -12.0%)",
-      "triggering_insider": "Altman Peter"
     }
   ]
 }
