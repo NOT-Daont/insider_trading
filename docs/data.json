@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17 18:45 UTC",
+  "updated_at": "2026-12-17 21:50 UTC",
   "metrics": {
-    "total_return_pct": 8.72,
-    "ytd_return_pct": 8.72,
-    "sharpe_ratio": 0.81,
+    "total_return_pct": 9.36,
+    "ytd_return_pct": 9.36,
+    "sharpe_ratio": 0.85,
     "max_drawdown_pct": 10.8,
     "total_trades": 261,
     "win_rate": 29.82,
-    "current_value": 108716.24
+    "current_value": 109361.03
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -373,7 +373,7 @@
       105475.62,
       105865.15,
       105252.08,
-      108716.24
+      109361.03
     ],
     "benchmark": [
       null,
@@ -555,7 +555,7 @@
       99553.95,
       97995.62,
       98263.82,
-      101171.57
+      101508.93
     ]
   },
   "positions": [
