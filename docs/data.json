@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 01:17 UTC",
+  "updated_at": "2026-12-18 18:30 UTC",
   "metrics": {
-    "total_return_pct": 5.4,
-    "ytd_return_pct": 5.4,
-    "sharpe_ratio": 0.52,
+    "total_return_pct": 10.11,
+    "ytd_return_pct": 10.11,
+    "sharpe_ratio": 0.91,
     "max_drawdown_pct": 10.8,
-    "total_trades": 261,
-    "win_rate": 29.82,
-    "current_value": 105404.62
+    "total_trades": 262,
+    "win_rate": 30.43,
+    "current_value": 110110.24
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -375,7 +375,7 @@
       105865.15,
       105252.08,
       109361.03,
-      105404.62
+      110110.24
     ],
     "benchmark": [
       null,
@@ -558,7 +558,7 @@
       97995.62,
       98263.82,
       101508.93,
-      98263.82
+      102526.64
     ]
   },
   "positions": [
@@ -847,15 +847,6 @@
       "avg_cost": 14.48,
       "opened_at": "2026-12-16",
       "triggering_insider": "Sriram Vandana",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "TYGO",
-      "shares": 36.0,
-      "avg_cost": 0.39,
-      "opened_at": "2026-12-16",
-      "triggering_insider": "ROESCHLEIN BILL",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1513,6 +1504,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-18 18:30:05",
+      "ticker": "TYGO",
+      "action": "SELL",
+      "price": 0.49,
+      "shares": 36.0,
+      "total_value": 17.8,
+      "reason": "Take profit (+26.3% ≥ +25.0%)",
+      "triggering_insider": "ROESCHLEIN BILL"
+    },
     {
       "timestamp": "2026-12-16 21:58:37",
       "ticker": "TYGO",
@@ -2502,16 +2503,6 @@
       "total_value": 10.36,
       "reason": "Stop loss (-15.9% ≤ -12.0%)",
       "triggering_insider": "Hassen Tyler Lewis"
-    },
-    {
-      "timestamp": "2026-10-16 20:34:07",
-      "ticker": "SKYH",
-      "action": "SELL",
-      "price": 9.1,
-      "shares": 568.0,
-      "total_value": 5168.8,
-      "reason": "Stop loss (-12.2% ≤ -12.0%)",
-      "triggering_insider": "Gonzalez Francisco"
     }
   ]
 }
