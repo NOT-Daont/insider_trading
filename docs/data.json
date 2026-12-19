@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 18:30 UTC",
+  "updated_at": "2026-12-19 01:03 UTC",
   "metrics": {
-    "total_return_pct": 10.11,
-    "ytd_return_pct": 10.11,
-    "sharpe_ratio": 0.91,
+    "total_return_pct": 11.1,
+    "ytd_return_pct": 11.1,
+    "sharpe_ratio": 0.98,
     "max_drawdown_pct": 10.8,
-    "total_trades": 262,
-    "win_rate": 30.43,
-    "current_value": 110110.24
+    "total_trades": 267,
+    "win_rate": 32.77,
+    "current_value": 111102.34
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -192,7 +192,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "portfolio": [
       100000.0,
@@ -375,7 +376,8 @@
       105865.15,
       105252.08,
       109361.03,
-      110110.24
+      110110.24,
+      111102.34
     ],
     "benchmark": [
       null,
@@ -558,7 +560,8 @@
       97995.62,
       98263.82,
       101508.93,
-      102526.64
+      102526.64,
+      101508.93
     ]
   },
   "positions": [
@@ -734,24 +737,6 @@
       "pnl_pct": null
     },
     {
-      "ticker": "MX",
-      "shares": 2370.0,
-      "avg_cost": 2.3,
-      "opened_at": "2026-11-18",
-      "triggering_insider": "LEE CHAE",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "MXCT",
-      "shares": 1.0,
-      "avg_cost": 1.25,
-      "opened_at": "2026-11-18",
-      "triggering_insider": "Masoud Maher",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "BH",
       "shares": 1.0,
       "avg_cost": 366.0,
@@ -797,15 +782,6 @@
       "pnl_pct": null
     },
     {
-      "ticker": "GSIT",
-      "shares": 2016.0,
-      "avg_cost": 2.71,
-      "opened_at": "2026-12-08",
-      "triggering_insider": "Schirle Douglas M.",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "REI",
       "shares": 5343.0,
       "avg_cost": 1.01,
@@ -824,15 +800,6 @@
       "pnl_pct": null
     },
     {
-      "ticker": "OPAL",
-      "shares": 8100.0,
-      "avg_cost": 0.65,
-      "opened_at": "2026-12-15",
-      "triggering_insider": "Birck Darrell",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
       "ticker": "MOB",
       "shares": 3054.0,
       "avg_cost": 1.1,
@@ -847,6 +814,15 @@
       "avg_cost": 14.48,
       "opened_at": "2026-12-16",
       "triggering_insider": "Sriram Vandana",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "CE",
+      "shares": 128.0,
+      "avg_cost": 43.2,
+      "opened_at": "2026-12-19",
+      "triggering_insider": "Kyrish Chuck",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1504,6 +1480,56 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-19 01:03:20",
+      "ticker": "CE",
+      "action": "BUY",
+      "price": 43.2,
+      "shares": 128.0,
+      "total_value": 5529.6,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Kyrish Chuck"
+    },
+    {
+      "timestamp": "2026-12-19 01:03:15",
+      "ticker": "GSIT",
+      "action": "SELL",
+      "price": 3.41,
+      "shares": 2016.0,
+      "total_value": 6874.56,
+      "reason": "Take profit (+25.8% ≥ +25.0%)",
+      "triggering_insider": "Schirle Douglas M."
+    },
+    {
+      "timestamp": "2026-12-19 01:03:15",
+      "ticker": "OPAL",
+      "action": "SELL",
+      "price": 0.82,
+      "shares": 8100.0,
+      "total_value": 6640.38,
+      "reason": "Take profit (+26.1% ≥ +25.0%)",
+      "triggering_insider": "Birck Darrell"
+    },
+    {
+      "timestamp": "2026-12-19 01:03:14",
+      "ticker": "MX",
+      "action": "SELL",
+      "price": 2.88,
+      "shares": 2370.0,
+      "total_value": 6825.6,
+      "reason": "Take profit (+25.2% ≥ +25.0%)",
+      "triggering_insider": "LEE CHAE"
+    },
+    {
+      "timestamp": "2026-12-19 01:03:14",
+      "ticker": "MXCT",
+      "action": "SELL",
+      "price": 1.58,
+      "shares": 1.0,
+      "total_value": 1.58,
+      "reason": "Take profit (+26.4% ≥ +25.0%)",
+      "triggering_insider": "Masoud Maher"
+    },
     {
       "timestamp": "2026-12-18 18:30:05",
       "ticker": "TYGO",
@@ -2453,56 +2479,6 @@
       "total_value": 6867.21,
       "reason": "Take profit (+61.4% ≥ +25.0%)",
       "triggering_insider": "Keller Eric L."
-    },
-    {
-      "timestamp": "2026-10-19 19:32:50",
-      "ticker": "LUCK",
-      "action": "SELL",
-      "price": 4.61,
-      "shares": 933.0,
-      "total_value": 4301.13,
-      "reason": "Stop loss (-12.7% ≤ -12.0%)",
-      "triggering_insider": "Lavan Robert M."
-    },
-    {
-      "timestamp": "2026-10-19 19:32:48",
-      "ticker": "XRN",
-      "action": "SELL",
-      "price": 29.61,
-      "shares": 143.0,
-      "total_value": 4234.23,
-      "reason": "Stop loss (-13.7% ≤ -12.0%)",
-      "triggering_insider": "Wittman Lori"
-    },
-    {
-      "timestamp": "2026-10-16 20:34:34",
-      "ticker": "UMH",
-      "action": "BUY",
-      "price": 15.24,
-      "shares": 4.0,
-      "total_value": 60.96,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "Miller Kevin S."
-    },
-    {
-      "timestamp": "2026-10-16 20:34:18",
-      "ticker": "INBX",
-      "action": "BUY",
-      "price": 89.83,
-      "shares": 57.0,
-      "total_value": 5120.31,
-      "reason": "Score 80.1 ≥ 70",
-      "triggering_insider": "Lappe Mark"
-    },
-    {
-      "timestamp": "2026-10-16 20:34:10",
-      "ticker": "ZONE",
-      "action": "SELL",
-      "price": 0.1,
-      "shares": 109.0,
-      "total_value": 10.36,
-      "reason": "Stop loss (-15.9% ≤ -12.0%)",
-      "triggering_insider": "Hassen Tyler Lewis"
     }
   ]
 }
