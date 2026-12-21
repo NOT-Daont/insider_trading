@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19 01:03 UTC",
+  "updated_at": "2026-12-21 21:53 UTC",
   "metrics": {
-    "total_return_pct": 11.1,
-    "ytd_return_pct": 11.1,
-    "sharpe_ratio": 0.98,
+    "total_return_pct": 11.59,
+    "ytd_return_pct": 11.59,
+    "sharpe_ratio": 1.01,
     "max_drawdown_pct": 10.8,
-    "total_trades": 267,
+    "total_trades": 268,
     "win_rate": 32.77,
-    "current_value": 111102.34
+    "current_value": 111594.3
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -193,7 +193,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-21"
     ],
     "portfolio": [
       100000.0,
@@ -377,7 +378,8 @@
       105252.08,
       109361.03,
       110110.24,
-      111102.34
+      111102.34,
+      111594.3
     ],
     "benchmark": [
       null,
@@ -561,7 +563,8 @@
       98263.82,
       101508.93,
       102526.64,
-      101508.93
+      101508.93,
+      103250.75
     ]
   },
   "positions": [
@@ -823,6 +826,15 @@
       "avg_cost": 43.2,
       "opened_at": "2026-12-19",
       "triggering_insider": "Kyrish Chuck",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "ANGX",
+      "shares": 1041.0,
+      "avg_cost": 5.36,
+      "opened_at": "2026-12-21",
+      "triggering_insider": "Sarowitz Steven I",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1427,6 +1439,32 @@
       "cluster": false
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-18",
+      "shares": 2997.0,
+      "price": 123.28,
+      "value": 369483.95,
+      "tx_code": "P",
+      "score": 81.7,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-18",
+      "shares": 2902.0,
+      "price": 125.68,
+      "value": 364720.75,
+      "tx_code": "P",
+      "score": 81.6,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "IBP",
       "insider_name": "Miller Michael Thomas",
       "insider_title": "Executive VP & CFO",
@@ -1451,35 +1489,19 @@
       "score": 81.4,
       "hit_rate": 50.0,
       "cluster": false
-    },
-    {
-      "ticker": "FTH",
-      "insider_name": "STEPHENSON BRIAN C",
-      "insider_title": "Chief Financial Officer",
-      "trade_date": "2026-06-22",
-      "shares": 3329.0,
-      "price": 23.28,
-      "value": 77499.12,
-      "tx_code": "P",
-      "score": 81.4,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "FCNCA",
-      "insider_name": "HOLDING FRANK B JR",
-      "insider_title": "Chairman and CEO",
-      "trade_date": "2026-06-05",
-      "shares": 43.0,
-      "price": 1970.0,
-      "value": 84710.0,
-      "tx_code": "P",
-      "score": 81.3,
-      "hit_rate": 50.0,
-      "cluster": false
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-21 21:53:35",
+      "ticker": "ANGX",
+      "action": "BUY",
+      "price": 5.36,
+      "shares": 1041.0,
+      "total_value": 5579.76,
+      "reason": "Score 70.1 ≥ 70",
+      "triggering_insider": "Sarowitz Steven I"
+    },
     {
       "timestamp": "2026-12-19 01:03:20",
       "ticker": "CE",
@@ -2469,16 +2491,6 @@
       "total_value": 5579.34,
       "reason": "Score 74.0 ≥ 70",
       "triggering_insider": "McCrystle Kevin Ross"
-    },
-    {
-      "timestamp": "2026-10-19 19:32:51",
-      "ticker": "RTSN",
-      "action": "SELL",
-      "price": 18.51,
-      "shares": 371.0,
-      "total_value": 6867.21,
-      "reason": "Take profit (+61.4% ≥ +25.0%)",
-      "triggering_insider": "Keller Eric L."
     }
   ]
 }
