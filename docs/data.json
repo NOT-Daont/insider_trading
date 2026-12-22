@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22 00:06 UTC",
+  "updated_at": "2026-12-22 03:05 UTC",
   "metrics": {
-    "total_return_pct": 11.6,
-    "ytd_return_pct": 11.6,
+    "total_return_pct": 11.58,
+    "ytd_return_pct": 11.58,
     "sharpe_ratio": 1.01,
     "max_drawdown_pct": 10.8,
-    "total_trades": 268,
+    "total_trades": 269,
     "win_rate": 32.77,
-    "current_value": 111597.26
+    "current_value": 111576.67
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -381,7 +381,7 @@
       110110.24,
       111102.34,
       111594.3,
-      111597.26
+      111576.67
     ],
     "benchmark": [
       null,
@@ -838,6 +838,15 @@
       "avg_cost": 5.36,
       "opened_at": "2026-12-21",
       "triggering_insider": "Sarowitz Steven I",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "ITOC",
+      "shares": 3984.0,
+      "avg_cost": 1.4,
+      "opened_at": "2026-12-22",
+      "triggering_insider": "Zhang Jianfei",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1495,6 +1504,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-22 03:05:32",
+      "ticker": "ITOC",
+      "action": "BUY",
+      "price": 1.4,
+      "shares": 3984.0,
+      "total_value": 5577.6,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Zhang Jianfei"
+    },
     {
       "timestamp": "2026-12-21 21:53:35",
       "ticker": "ANGX",
@@ -2484,16 +2503,6 @@
       "total_value": 5576.0,
       "reason": "Score 71.1 ≥ 70",
       "triggering_insider": "Opaleye Management Inc."
-    },
-    {
-      "timestamp": "2026-10-19 22:02:37",
-      "ticker": "GRSD",
-      "action": "BUY",
-      "price": 1.38,
-      "shares": 4043.0,
-      "total_value": 5579.34,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "McCrystle Kevin Ross"
     }
   ]
 }
