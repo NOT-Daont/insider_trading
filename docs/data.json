@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22 20:05 UTC",
+  "updated_at": "2026-12-22 22:47 UTC",
   "metrics": {
-    "total_return_pct": 11.6,
-    "ytd_return_pct": 11.6,
-    "sharpe_ratio": 1.01,
+    "total_return_pct": 11.4,
+    "ytd_return_pct": 11.4,
+    "sharpe_ratio": 1.0,
     "max_drawdown_pct": 10.8,
     "total_trades": 273,
     "win_rate": 32.23,
-    "current_value": 111598.59
+    "current_value": 111396.54
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -381,7 +381,7 @@
       110110.24,
       111102.34,
       111594.3,
-      111598.59
+      111396.54
     ],
     "benchmark": [
       null,
@@ -567,7 +567,7 @@
       102526.64,
       101508.93,
       103250.75,
-      102655.76
+      102858.35
     ]
   },
   "positions": [
@@ -1269,6 +1269,19 @@
       "cluster": false
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-21",
+      "shares": 8484.0,
+      "price": 129.78,
+      "value": 1101073.88,
+      "tx_code": "P",
+      "score": 84.7,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "FCNCA",
       "insider_name": "HOLDING FRANK B JR",
       "insider_title": "Chairman and CEO",
@@ -1399,6 +1412,19 @@
       "cluster": false
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-21",
+      "shares": 4416.0,
+      "price": 129.03,
+      "value": 569791.62,
+      "tx_code": "P",
+      "score": 82.7,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "FCNCA",
       "insider_name": "HOLDING FRANK B JR",
       "insider_title": "Chairman and CEO",
@@ -1473,32 +1499,6 @@
       "value": 412695.89,
       "tx_code": "P",
       "score": 81.7,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-18",
-      "shares": 2997.0,
-      "price": 123.28,
-      "value": 369483.95,
-      "tx_code": "P",
-      "score": 81.7,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-18",
-      "shares": 2902.0,
-      "price": 125.68,
-      "value": 364720.75,
-      "tx_code": "P",
-      "score": 81.6,
       "hit_rate": 50.0,
       "cluster": false
     }
