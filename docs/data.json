@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23 19:44 UTC",
+  "updated_at": "2026-12-23 22:37 UTC",
   "metrics": {
-    "total_return_pct": 12.79,
-    "ytd_return_pct": 12.79,
+    "total_return_pct": 12.83,
+    "ytd_return_pct": 12.83,
     "sharpe_ratio": 1.1,
     "max_drawdown_pct": 10.8,
-    "total_trades": 275,
+    "total_trades": 276,
     "win_rate": 32.79,
-    "current_value": 112793.2
+    "current_value": 112828.18
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -383,7 +383,7 @@
       111102.34,
       111594.3,
       111396.54,
-      112793.2
+      112828.18
     ],
     "benchmark": [
       null,
@@ -570,7 +570,7 @@
       101508.93,
       103250.75,
       102858.35,
-      103438.49
+      103668.57
     ]
   },
   "positions": [
@@ -850,6 +850,15 @@
       "avg_cost": 5.63,
       "opened_at": "2026-12-23",
       "triggering_insider": "Neeser Jordan",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "PRLD",
+      "shares": 317.0,
+      "avg_cost": 4.28,
+      "opened_at": "2026-12-23",
+      "triggering_insider": "ORBIMED ADVISORS LLC",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1507,6 +1516,16 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-23 22:37:26",
+      "ticker": "PRLD",
+      "action": "BUY",
+      "price": 4.28,
+      "shares": 317.0,
+      "total_value": 1356.76,
+      "reason": "Score 80.7 ≥ 70",
+      "triggering_insider": "ORBIMED ADVISORS LLC"
+    },
     {
       "timestamp": "2026-12-23 19:44:26",
       "ticker": "IE",
@@ -2496,16 +2515,6 @@
       "total_value": 18.1,
       "reason": "Score 70.6 ≥ 70",
       "triggering_insider": "Opaleye Management Inc."
-    },
-    {
-      "timestamp": "2026-10-26 22:21:28",
-      "ticker": "THRM",
-      "action": "BUY",
-      "price": 28.59,
-      "shares": 172.0,
-      "total_value": 4917.48,
-      "reason": "Score 74.0 ≥ 70",
-      "triggering_insider": "Presley William T."
     }
   ]
 }
