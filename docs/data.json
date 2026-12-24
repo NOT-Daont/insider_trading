@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23 22:37 UTC",
+  "updated_at": "2026-12-24 02:17 UTC",
   "metrics": {
-    "total_return_pct": 12.83,
-    "ytd_return_pct": 12.83,
-    "sharpe_ratio": 1.1,
+    "total_return_pct": 12.04,
+    "ytd_return_pct": 12.04,
+    "sharpe_ratio": 1.03,
     "max_drawdown_pct": 10.8,
-    "total_trades": 276,
+    "total_trades": 277,
     "win_rate": 32.79,
-    "current_value": 112828.18
+    "current_value": 112041.79
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -196,7 +196,8 @@
       "2026-12-19",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "portfolio": [
       100000.0,
@@ -383,7 +384,8 @@
       111102.34,
       111594.3,
       111396.54,
-      112828.18
+      112828.18,
+      112041.79
     ],
     "benchmark": [
       null,
@@ -570,7 +572,8 @@
       101508.93,
       103250.75,
       102858.35,
-      103668.57
+      103668.57,
+      102858.35
     ]
   },
   "positions": [
@@ -859,6 +862,15 @@
       "avg_cost": 4.28,
       "opened_at": "2026-12-23",
       "triggering_insider": "ORBIMED ADVISORS LLC",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "JUSH",
+      "shares": 8.0,
+      "avg_cost": 0.25,
+      "opened_at": "2026-12-24",
+      "triggering_insider": "Cacioppo James",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1229,6 +1241,19 @@
       "cluster": false
     },
     {
+      "ticker": "NGTF",
+      "insider_name": "CHAN JIMMY",
+      "insider_title": "Chief Executive Officer",
+      "trade_date": "2025-07-25",
+      "shares": 1000.0,
+      "price": 0.01,
+      "value": 10.0,
+      "tx_code": "P",
+      "score": 89.0,
+      "hit_rate": 100.0,
+      "cluster": false
+    },
+    {
       "ticker": "ADRX",
       "insider_name": "ORBIMED ADVISORS LLC",
       "insider_title": "Director",
@@ -1500,22 +1525,19 @@
       "score": 81.8,
       "hit_rate": 50.0,
       "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-11",
-      "shares": 3269.0,
-      "price": 126.25,
-      "value": 412695.89,
-      "tx_code": "P",
-      "score": 81.7,
-      "hit_rate": 50.0,
-      "cluster": false
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-24 02:17:28",
+      "ticker": "JUSH",
+      "action": "BUY",
+      "price": 0.25,
+      "shares": 8.0,
+      "total_value": 1.98,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Cacioppo James"
+    },
     {
       "timestamp": "2026-12-23 22:37:26",
       "ticker": "PRLD",
@@ -2505,16 +2527,6 @@
       "total_value": 5601.75,
       "reason": "Max hold period (180d ≥ 180d, P/L: +12.8%)",
       "triggering_insider": "SWETMAN CHEVIS"
-    },
-    {
-      "timestamp": "2026-10-26 22:21:43",
-      "ticker": "GRCE",
-      "action": "BUY",
-      "price": 1.81,
-      "shares": 10.0,
-      "total_value": 18.1,
-      "reason": "Score 70.6 ≥ 70",
-      "triggering_insider": "Opaleye Management Inc."
     }
   ]
 }
