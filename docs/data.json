@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26 02:04 UTC",
+  "updated_at": "2026-12-28 23:35 UTC",
   "metrics": {
-    "total_return_pct": 13.1,
-    "ytd_return_pct": 13.1,
-    "sharpe_ratio": 1.11,
+    "total_return_pct": 12.49,
+    "ytd_return_pct": 12.49,
+    "sharpe_ratio": 1.06,
     "max_drawdown_pct": 10.8,
-    "total_trades": 277,
-    "win_rate": 32.79,
-    "current_value": 113099.24
+    "total_trades": 279,
+    "win_rate": 32.52,
+    "current_value": 112488.51
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -199,7 +199,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-28"
     ],
     "portfolio": [
       100000.0,
@@ -389,7 +390,8 @@
       112828.18,
       113099.23,
       113099.24,
-      113099.24
+      113099.24,
+      112488.51
     ],
     "benchmark": [
       null,
@@ -579,19 +581,11 @@
       103668.57,
       104485.84,
       104485.84,
-      104485.84
+      104485.84,
+      104252.95
     ]
   },
   "positions": [
-    {
-      "ticker": "FNWD",
-      "shares": 82.0,
-      "avg_cost": 36.73,
-      "opened_at": "2026-07-01",
-      "triggering_insider": "Bochnowski Benjamin J",
-      "current_price": null,
-      "pnl_pct": null
-    },
     {
       "ticker": "CAG",
       "shares": 303.0,
@@ -879,6 +873,15 @@
       "triggering_insider": "Cacioppo James",
       "current_price": null,
       "pnl_pct": null
+    },
+    {
+      "ticker": "DOLE",
+      "shares": 210.0,
+      "avg_cost": 14.02,
+      "opened_at": "2026-12-28",
+      "triggering_insider": "Devine Jacinta Frances",
+      "current_price": null,
+      "pnl_pct": null
     }
   ],
   "transactions": [
@@ -955,6 +958,32 @@
       "shares": 4171.0,
       "price": 0.72,
       "value": 3001.03,
+      "tx_code": "P",
+      "score": 89.0,
+      "hit_rate": 50.0,
+      "cluster": true
+    },
+    {
+      "ticker": "DOLE",
+      "insider_name": "Devine Jacinta Frances",
+      "insider_title": "Chief Financial Officer",
+      "trade_date": "2026-12-22",
+      "shares": 947.2716,
+      "price": 13.41,
+      "value": 12699.98,
+      "tx_code": "P",
+      "score": 89.0,
+      "hit_rate": 50.0,
+      "cluster": true
+    },
+    {
+      "ticker": "DOLE",
+      "insider_name": "Byrne Rory Patrick",
+      "insider_title": "Chief Executive Officer",
+      "trade_date": "2026-12-22",
+      "shares": 895.0599,
+      "price": 13.41,
+      "value": 11999.98,
       "tx_code": "P",
       "score": 89.0,
       "hit_rate": 50.0,
@@ -1505,35 +1534,29 @@
       "score": 82.0,
       "hit_rate": 50.0,
       "cluster": false
-    },
-    {
-      "ticker": "FCNCA",
-      "insider_name": "HOLDING FRANK B JR",
-      "insider_title": "Chairman and CEO",
-      "trade_date": "2026-06-05",
-      "shares": 47.0,
-      "price": 2050.0,
-      "value": 96350.0,
-      "tx_code": "P",
-      "score": 81.8,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-11",
-      "shares": 3313.0,
-      "price": 125.22,
-      "value": 414849.55,
-      "tx_code": "P",
-      "score": 81.8,
-      "hit_rate": 50.0,
-      "cluster": false
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-28 23:34:48",
+      "ticker": "DOLE",
+      "action": "BUY",
+      "price": 14.02,
+      "shares": 210.0,
+      "total_value": 2944.2,
+      "reason": "Score 89.0 ≥ 70",
+      "triggering_insider": "Devine Jacinta Frances"
+    },
+    {
+      "timestamp": "2026-12-28 23:34:35",
+      "ticker": "FNWD",
+      "action": "SELL",
+      "price": 35.91,
+      "shares": 82.0,
+      "total_value": 2944.62,
+      "reason": "Max hold period (180d ≥ 180d, P/L: -2.2%)",
+      "triggering_insider": "Bochnowski Benjamin J"
+    },
     {
       "timestamp": "2026-12-24 02:17:28",
       "ticker": "JUSH",
@@ -2513,26 +2536,6 @@
       "total_value": 4126.8,
       "reason": "Stop loss (-19.4% ≤ -12.0%)",
       "triggering_insider": "Lappe Mark"
-    },
-    {
-      "timestamp": "2026-10-27 01:15:42",
-      "ticker": "STC",
-      "action": "BUY",
-      "price": 42.96,
-      "shares": 130.0,
-      "total_value": 5584.8,
-      "reason": "Score 73.0 ≥ 70",
-      "triggering_insider": "BRADLEY C ALLEN JR"
-    },
-    {
-      "timestamp": "2026-10-27 01:15:38",
-      "ticker": "PFBX",
-      "action": "SELL",
-      "price": 24.25,
-      "shares": 231.0,
-      "total_value": 5601.75,
-      "reason": "Max hold period (180d ≥ 180d, P/L: +12.8%)",
-      "triggering_insider": "SWETMAN CHEVIS"
     }
   ]
 }
