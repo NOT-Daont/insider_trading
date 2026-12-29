@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28 23:35 UTC",
+  "updated_at": "2026-12-29 01:32 UTC",
   "metrics": {
-    "total_return_pct": 12.49,
-    "ytd_return_pct": 12.49,
-    "sharpe_ratio": 1.06,
+    "total_return_pct": 13.13,
+    "ytd_return_pct": 13.13,
+    "sharpe_ratio": 1.1,
     "max_drawdown_pct": 10.8,
     "total_trades": 279,
     "win_rate": 32.52,
-    "current_value": 112488.51
+    "current_value": 113125.22
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -200,7 +200,8 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "portfolio": [
       100000.0,
@@ -391,7 +392,8 @@
       113099.23,
       113099.24,
       113099.24,
-      112488.51
+      112488.51,
+      113125.22
     ],
     "benchmark": [
       null,
@@ -582,7 +584,8 @@
       104485.84,
       104485.84,
       104485.84,
-      104252.95
+      104252.95,
+      104485.84
     ]
   },
   "positions": [
@@ -936,6 +939,19 @@
       "score": 93.3,
       "hit_rate": 100.0,
       "cluster": false
+    },
+    {
+      "ticker": "CLDI",
+      "insider_name": "Poma Eric E",
+      "insider_title": "Chief Executive Officer",
+      "trade_date": "2026-12-23",
+      "shares": 157895.0,
+      "price": 0.95,
+      "value": 150000.25,
+      "tx_code": "P",
+      "score": 89.0,
+      "hit_rate": 50.0,
+      "cluster": true
     },
     {
       "ticker": "BRNX",
@@ -1519,19 +1535,6 @@
       "value": 109738.39,
       "tx_code": "P",
       "score": 82.3,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "CUEN",
-      "insider_name": "Maimon Shalom Arik",
-      "insider_title": "CEO",
-      "trade_date": "2026-09-23",
-      "shares": 1000.0,
-      "price": 0.54,
-      "value": 540.0,
-      "tx_code": "P",
-      "score": 82.0,
       "hit_rate": 50.0,
       "cluster": false
     }
