@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29 21:00 UTC",
+  "updated_at": "2026-12-29 23:09 UTC",
   "metrics": {
-    "total_return_pct": 13.55,
-    "ytd_return_pct": 13.55,
+    "total_return_pct": 13.49,
+    "ytd_return_pct": 13.49,
     "sharpe_ratio": 1.13,
     "max_drawdown_pct": 10.8,
     "total_trades": 281,
     "win_rate": 32.26,
-    "current_value": 113553.65
+    "current_value": 113492.99
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -393,7 +393,7 @@
       113099.24,
       113099.24,
       112488.51,
-      113553.65
+      113492.99
     ],
     "benchmark": [
       null,
@@ -585,7 +585,7 @@
       104485.84,
       104485.84,
       104252.95,
-      103918.4
+      103926.88
     ]
   },
   "positions": [
@@ -1435,6 +1435,19 @@
       "cluster": false
     },
     {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-28",
+      "shares": 6263.0,
+      "price": 128.06,
+      "value": 802036.65,
+      "tx_code": "P",
+      "score": 83.7,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
       "ticker": "ADRX",
       "insider_name": "ORBIMED ADVISORS LLC",
       "insider_title": "Director",
@@ -1477,6 +1490,19 @@
       "ticker": "TEAM",
       "insider_name": "Cannon-Brookes Michael",
       "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-28",
+      "shares": 5337.0,
+      "price": 127.38,
+      "value": 679847.34,
+      "tx_code": "P",
+      "score": 83.1,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
       "trade_date": "2026-11-25",
       "shares": 3800.0,
       "price": 137.03,
@@ -1509,32 +1535,6 @@
       "value": 569791.62,
       "tx_code": "P",
       "score": 82.7,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "FCNCA",
-      "insider_name": "HOLDING FRANK B JR",
-      "insider_title": "Chairman and CEO",
-      "trade_date": "2026-06-05",
-      "shares": 60.0,
-      "price": 1860.0,
-      "value": 111600.0,
-      "tx_code": "P",
-      "score": 82.3,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "FCNCA",
-      "insider_name": "HOLDING FRANK B JR",
-      "insider_title": "Chairman and CEO",
-      "trade_date": "2026-06-05",
-      "shares": 61.0,
-      "price": 1798.99,
-      "value": 109738.39,
-      "tx_code": "P",
-      "score": 82.3,
       "hit_rate": 50.0,
       "cluster": false
     }
