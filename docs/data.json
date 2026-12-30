@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29 23:09 UTC",
+  "updated_at": "2026-12-30 02:30 UTC",
   "metrics": {
-    "total_return_pct": 13.49,
-    "ytd_return_pct": 13.49,
-    "sharpe_ratio": 1.13,
+    "total_return_pct": 12.44,
+    "ytd_return_pct": 12.44,
+    "sharpe_ratio": 1.05,
     "max_drawdown_pct": 10.8,
     "total_trades": 281,
     "win_rate": 32.26,
-    "current_value": 113492.99
+    "current_value": 112436.01
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -201,7 +201,8 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "portfolio": [
       100000.0,
@@ -393,7 +394,8 @@
       113099.24,
       113099.24,
       112488.51,
-      113492.99
+      113492.99,
+      112436.01
     ],
     "benchmark": [
       null,
@@ -585,7 +587,8 @@
       104485.84,
       104485.84,
       104252.95,
-      103926.88
+      103926.88,
+      104252.95
     ]
   },
   "positions": [
@@ -939,6 +942,19 @@
       "score": 93.3,
       "hit_rate": 100.0,
       "cluster": false
+    },
+    {
+      "ticker": "KBSX",
+      "insider_name": "CHUANG DAVID",
+      "insider_title": "Chairman and CEO",
+      "trade_date": "2026-07-26",
+      "shares": 3900.0,
+      "price": 0.89,
+      "value": 3471.0,
+      "tx_code": "P",
+      "score": 92.5,
+      "hit_rate": 100.0,
+      "cluster": true
     },
     {
       "ticker": "CLDI",
@@ -1318,6 +1334,19 @@
       "cluster": true
     },
     {
+      "ticker": "KBSX",
+      "insider_name": "Tadla Sebastian Waldemar",
+      "insider_title": "Chief Financial Officer",
+      "trade_date": "2026-07-17",
+      "shares": 2.0,
+      "price": 0.9,
+      "value": 1.79,
+      "tx_code": "P",
+      "score": 87.7,
+      "hit_rate": 100.0,
+      "cluster": true
+    },
+    {
       "ticker": "ADRX",
       "insider_name": "ORBIMED ADVISORS LLC",
       "insider_title": "Director",
@@ -1509,32 +1538,6 @@
       "value": 520698.04,
       "tx_code": "P",
       "score": 82.8,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "CUEN",
-      "insider_name": "Maimon Shalom Arik",
-      "insider_title": "CEO",
-      "trade_date": "2026-09-23",
-      "shares": 1200.0,
-      "price": 0.55,
-      "value": 660.0,
-      "tx_code": "P",
-      "score": 82.8,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-21",
-      "shares": 4416.0,
-      "price": 129.03,
-      "value": 569791.62,
-      "tx_code": "P",
-      "score": 82.7,
       "hit_rate": 50.0,
       "cluster": false
     }
