@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30 02:30 UTC",
+  "updated_at": "2026-12-30 20:29 UTC",
   "metrics": {
-    "total_return_pct": 12.44,
-    "ytd_return_pct": 12.44,
-    "sharpe_ratio": 1.05,
+    "total_return_pct": 10.43,
+    "ytd_return_pct": 10.43,
+    "sharpe_ratio": 0.89,
     "max_drawdown_pct": 10.8,
-    "total_trades": 281,
-    "win_rate": 32.26,
-    "current_value": 112436.01
+    "total_trades": 286,
+    "win_rate": 31.75,
+    "current_value": 110427.31
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -395,7 +395,7 @@
       113099.24,
       112488.51,
       113492.99,
-      112436.01
+      110427.31
     ],
     "benchmark": [
       null,
@@ -588,7 +588,7 @@
       104485.84,
       104252.95,
       103926.88,
-      104252.95
+      102916.24
     ]
   },
   "positions": [
@@ -652,15 +652,6 @@
       "avg_cost": 15.24,
       "opened_at": "2026-10-16",
       "triggering_insider": "Miller Kevin S.",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "RAPP",
-      "shares": 170.0,
-      "avg_cost": 25.06,
-      "opened_at": "2026-10-22",
-      "triggering_insider": "Ignelzi Troy A.",
       "current_price": null,
       "pnl_pct": null
     },
@@ -733,15 +724,6 @@
       "avg_cost": 6.1,
       "opened_at": "2026-11-11",
       "triggering_insider": "Friedrichsen Eric",
-      "current_price": null,
-      "pnl_pct": null
-    },
-    {
-      "ticker": "LRMR",
-      "shares": 1825.0,
-      "avg_cost": 3.0,
-      "opened_at": "2026-11-16",
-      "triggering_insider": "BEN-MAIMON CAROLE",
       "current_price": null,
       "pnl_pct": null
     },
@@ -886,6 +868,33 @@
       "avg_cost": 0.7,
       "opened_at": "2026-12-29",
       "triggering_insider": "Brenmiller Nir",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "CLDI",
+      "shares": 4993.0,
+      "avg_cost": 1.11,
+      "opened_at": "2026-12-30",
+      "triggering_insider": "Poma Eric E",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "RICK",
+      "shares": 128.0,
+      "avg_cost": 22.17,
+      "opened_at": "2026-12-30",
+      "triggering_insider": "Molina Albert M.",
+      "current_price": null,
+      "pnl_pct": null
+    },
+    {
+      "ticker": "CULP",
+      "shares": 2.0,
+      "avg_cost": 4.11,
+      "opened_at": "2026-12-30",
+      "triggering_insider": "CULP ROBERT GEORGE IV",
       "current_price": null,
       "pnl_pct": null
     }
@@ -1543,6 +1552,56 @@
     }
   ],
   "trades": [
+    {
+      "timestamp": "2026-12-30 20:29:24",
+      "ticker": "CULP",
+      "action": "BUY",
+      "price": 4.11,
+      "shares": 2.0,
+      "total_value": 8.22,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "CULP ROBERT GEORGE IV"
+    },
+    {
+      "timestamp": "2026-12-30 20:29:20",
+      "ticker": "RICK",
+      "action": "BUY",
+      "price": 22.17,
+      "shares": 128.0,
+      "total_value": 2837.76,
+      "reason": "Score 74.0 ≥ 70",
+      "triggering_insider": "Molina Albert M."
+    },
+    {
+      "timestamp": "2026-12-30 20:29:10",
+      "ticker": "CLDI",
+      "action": "BUY",
+      "price": 1.11,
+      "shares": 4993.0,
+      "total_value": 5542.23,
+      "reason": "Score 89.0 ≥ 70",
+      "triggering_insider": "Poma Eric E"
+    },
+    {
+      "timestamp": "2026-12-30 20:29:03",
+      "ticker": "LRMR",
+      "action": "SELL",
+      "price": 2.6,
+      "shares": 1825.0,
+      "total_value": 4745.0,
+      "reason": "Stop loss (-13.3% ≤ -12.0%)",
+      "triggering_insider": "BEN-MAIMON CAROLE"
+    },
+    {
+      "timestamp": "2026-12-30 20:29:02",
+      "ticker": "RAPP",
+      "action": "SELL",
+      "price": 21.44,
+      "shares": 170.0,
+      "total_value": 3644.8,
+      "reason": "Stop loss (-14.4% ≤ -12.0%)",
+      "triggering_insider": "Ignelzi Troy A."
+    },
     {
       "timestamp": "2026-12-29 20:59:38",
       "ticker": "BRNX",
@@ -2492,56 +2551,6 @@
       "total_value": 5552.1,
       "reason": "Score 74.0 ≥ 70",
       "triggering_insider": "Barrett Patrick Sean"
-    },
-    {
-      "timestamp": "2026-10-30 18:55:21",
-      "ticker": "TTMI",
-      "action": "SELL",
-      "price": 79.87,
-      "shares": 45.0,
-      "total_value": 3594.15,
-      "reason": "Stop loss (-12.0% ≤ -12.0%)",
-      "triggering_insider": "Roks Edwin"
-    },
-    {
-      "timestamp": "2026-10-30 18:55:19",
-      "ticker": "PVH",
-      "action": "SELL",
-      "price": 89.9,
-      "shares": 69.0,
-      "total_value": 6203.1,
-      "reason": "Take profit (+25.4% ≥ +25.0%)",
-      "triggering_insider": "Larsson Stefan"
-    },
-    {
-      "timestamp": "2026-10-30 18:55:19",
-      "ticker": "XBP",
-      "action": "SELL",
-      "price": 2.71,
-      "shares": 1616.0,
-      "total_value": 4379.36,
-      "reason": "Stop loss (-15.0% ≤ -12.0%)",
-      "triggering_insider": "Jonovic Andrej"
-    },
-    {
-      "timestamp": "2026-10-30 18:55:18",
-      "ticker": "KMPR",
-      "action": "SELL",
-      "price": 32.88,
-      "shares": 79.0,
-      "total_value": 2597.52,
-      "reason": "Take profit (+25.6% ≥ +25.0%)",
-      "triggering_insider": "Camden Bradley T"
-    },
-    {
-      "timestamp": "2026-10-29 22:29:12",
-      "ticker": "CURI",
-      "action": "SELL",
-      "price": 2.53,
-      "shares": 1.0,
-      "total_value": 2.53,
-      "reason": "Stop loss (-12.2% ≤ -12.0%)",
-      "triggering_insider": "Stinchcomb Clinton Larry"
     }
   ]
 }
