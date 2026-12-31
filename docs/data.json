@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31 20:44 UTC",
+  "updated_at": "2026-12-31 23:12 UTC",
   "metrics": {
-    "total_return_pct": 9.82,
-    "ytd_return_pct": 9.82,
-    "sharpe_ratio": 0.84,
+    "total_return_pct": 9.13,
+    "ytd_return_pct": 9.13,
+    "sharpe_ratio": 0.79,
     "max_drawdown_pct": 10.8,
     "total_trades": 288,
     "win_rate": 31.5,
-    "current_value": 109817.38
+    "current_value": 109134.51
   },
   "starting_capital": 100000.0,
   "chart": {
@@ -397,7 +397,7 @@
       112488.51,
       113492.99,
       110547.56,
-      109817.38
+      109134.51
     ],
     "benchmark": [
       null,
@@ -591,7 +591,7 @@
       104252.95,
       103926.88,
       102986.8,
-      102032.6
+      102111.65
     ]
   },
   "positions": [
@@ -1479,6 +1479,19 @@
       "ticker": "TEAM",
       "insider_name": "Cannon-Brookes Michael",
       "insider_title": "CEO, Co-Founder",
+      "trade_date": "2026-12-31",
+      "shares": 6775.0,
+      "price": 127.26,
+      "value": 862195.31,
+      "tx_code": "P",
+      "score": 83.8,
+      "hit_rate": 50.0,
+      "cluster": false
+    },
+    {
+      "ticker": "TEAM",
+      "insider_name": "Cannon-Brookes Michael",
+      "insider_title": "CEO, Co-Founder",
       "trade_date": "2026-12-28",
       "shares": 6263.0,
       "price": 128.06,
@@ -1531,25 +1544,12 @@
       "ticker": "TEAM",
       "insider_name": "Cannon-Brookes Michael",
       "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-12-28",
-      "shares": 5337.0,
-      "price": 127.38,
-      "value": 679847.34,
+      "trade_date": "2026-12-30",
+      "shares": 5737.0,
+      "price": 128.31,
+      "value": 736092.1,
       "tx_code": "P",
-      "score": 83.1,
-      "hit_rate": 50.0,
-      "cluster": false
-    },
-    {
-      "ticker": "TEAM",
-      "insider_name": "Cannon-Brookes Michael",
-      "insider_title": "CEO, Co-Founder",
-      "trade_date": "2026-11-25",
-      "shares": 3800.0,
-      "price": 137.03,
-      "value": 520698.04,
-      "tx_code": "P",
-      "score": 82.8,
+      "score": 83.2,
       "hit_rate": 50.0,
       "cluster": false
     }
